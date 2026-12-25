@@ -1,0 +1,21 @@
+[package]
+name = "dynmac"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+block2 = "0.6"
+chrono = "0.4"
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-core-foundation = "0.3"
+objc2-foundation = "0.3"
+objc2-quartz-core = "0.3"
+objc2-service-management = "0.3"
+# Key order is kept so installing hooks does not reshuffle the agents' settings files.
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[profile.release]
+lto = true
+strip = true

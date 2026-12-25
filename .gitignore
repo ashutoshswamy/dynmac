@@ -1,0 +1,6 @@
+/target
+/dynmac.app
+/dynmac.dmg
+__pycache__
+.DS_Store
+/video
