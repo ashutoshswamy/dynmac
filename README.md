@@ -7,6 +7,8 @@
 
 A Dynamic Island for the MacBook notch. It shows what your AI agents are doing and the song that is playing.
 
+**[Try it in your browser at dynmac.ashutoshswamy.in](https://dynmac.ashutoshswamy.in)**
+
 - **Know when it's done.** The notch opens when Claude Code, Codex, OpenCode or Antigravity finishes a task.
 - **Know when it needs you.** Claude Code and Codex waiting for permission show up at once.
 - **See limits coming.** Session and weekly limits, with alerts at 80% and 95%.
